@@ -1,0 +1,5 @@
+Several features of the mod can be configured via datapacks! I recommend using [KubeJS](https://www.curseforge.com/minecraft/mc-mods/kubejs).
+
+What entities give what gene can be modified in the `/data/<your_pack_name>/geneticsresequenced/entity_genes/` directory. You can see the default ones [here](https://github.com/aaronhowser1/Genetics-Resequenced/tree/Forge-1.19.2/src/main/resources/data/geneticsresequenced/geneticsresequenced/entity_genes). Basically, just copy the format used by the files there.
+
+Gene Requirements are also configured in the same way! These go in `/data/geneticsresequenced/geneticsresequenced/gene_requirements`, and you can see the default ones [here](https://github.com/aaronhowser1/Genetics-Resequenced/tree/Forge-1.19.2/src/main/resources/data/geneticsresequenced/geneticsresequenced/gene_requirements).
